@@ -1,0 +1,45 @@
+res.send- kooi bhi text or msg bhej skte hao
+
+
+REST(Representational state transfer)-
+Rest is an archtectural style that defines a set of constraints to be used for creating web services.
+
+CRUD- Create Read Update & Delete
+GET - retreives resources.
+POST - submts new data to the server
+PUT - update existing data 
+PATCH - update existing data partially
+DELETE - removes data
+
+Creating RESTful APIs
+GET     /posts      To get data for all posts
+POST    /posts      to add a new post
+GET     /posts/:id  to get one post(using id)
+PATCH   /posts/:id  to update specific post
+DELETE  /posts/:id  to delete specific post
+
+Implement : POST/posts
+POST    /posts   to add a new post
+2 routes
+1. serve the form    GET    /posts/new
+2. add the new post  POST   /
+
+Redirect - 
+res.redirect(URL)
+
+GET/POSTS/:id
+GET    /posts/:id    to get one post (using id)
+
+Create id for posts
+UUID package- universally unique identifier
+
+PATCH/posts/:id
+PATCh   /posts/:id   to update specific post
+
+Create from for update
+Serve the edit form    GET    /posts/:id/edit
+method-override-Lets you use HTTP verbs such as PUT or DELETE in places where the client doesn't support it.
+for instal -    $ npm install method-override
+
+destroy route - /posts/:id
+DELETE   /posts/:id    to delete specific post
